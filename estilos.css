@@ -1,0 +1,51 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  padding: 1rem;
+  background-color: #fafafa;
+  border-bottom: 1px solid #ddd;
+}
+
+h1 {
+  margin-bottom: 0.3rem;
+}
+
+.productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.producto {
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.producto img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.boton {
+  display: inline-block;
+  margin-top: 0.5rem;
+  background-color: #25D366;
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+
+.boton:hover {
+  background-color: #1ebe5d;
+}
